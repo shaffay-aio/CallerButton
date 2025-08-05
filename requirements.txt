@@ -1,0 +1,4 @@
+uvicorn
+fastapi
+retell-sdk
+python-dotenv
